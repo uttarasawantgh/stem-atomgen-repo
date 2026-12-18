@@ -11,7 +11,7 @@ This repository predicts 2D crystal structure descriptions (lattice lengths, ang
   * **Test split:** 352 samples (strictly held out for final `csv.zip` prediction generation)
 * **Columns:** `id`, `image` (PIL grayscale `256x256`, mode `L`), `question`, `answer`, `messages`
 * **Target format:** ` // a b c // alpha beta gamma // Elem x y z ... . The miller index is (h k l).`
-* **YouTube link:** https://youtu.be/zJm9tsRPuL4
+* **YouTube link:** [Video Recording](https://youtu.be/zJm9tsRPuL4)
 ## Repository Structure
 
 ```text
