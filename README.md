@@ -24,6 +24,6 @@ This repository predicts 2D crystal structure descriptions (lattice lengths, ang
 ├── requirements.txt        # Pip requirements
 ├── LICENSE                 # MIT License
 └── .gitignore              # Excludes .venv/, data/, outputs/, checkpoints/, and .env
-
+```
 
 *Acknowledgments: Gemini was used for workflow guidance, documentation drafting, and troubleshooting during this submission.*
